@@ -2,11 +2,10 @@
 
 Track warranties, returns and EMIs for everything you buy, online or offline.
 
-**[Download the Android APK](PASTE_APK_LINK_HERE)**
+
 
 ## Screenshots
 
-![alt text](<Screenshot 2026-12-27 224446.png>)
 
 | Dashboard | Products |
 |---|---|
