@@ -1,0 +1,11 @@
+﻿# Node / Backend
+node_modules/
+backend/node_modules/
+.env
+backend/.env
+
+# Flutter / Mobile
+mobile/build/
+mobile/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
