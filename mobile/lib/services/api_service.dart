@@ -5,8 +5,10 @@ import 'package:shared_preferences/shared_preferences.dart';
 class ApiService {
   // Android Emulator -> 10.0.2.2
   // Physical Phone   -> replace with your laptop's IPv4 (e.g., 192.168.1.15)
-  static const String baseUrl = 'http://localhost:5000/api';
-
+  static const String baseUrl = String.fromEnvironment(
+  'API_BASE_URL',
+  defaultValue: 'http://localhost:5000/api',
+);
   // Token helpers
   static Future<void> saveToken(String token) async {
     final prefs = await SharedPreferences.getInstance();
